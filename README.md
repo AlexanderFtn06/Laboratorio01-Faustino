@@ -1,6 +1,6 @@
 ## Lab01 - Android Studio y GitHub
 
-#Alexander Oliver Faustino Quispe
+# Alexander Oliver Faustino Quispe
 
 Primer laboratorio del curso Progamaciones Moviles
 Desarrollada en Kotlin con Jetpack Compose 
